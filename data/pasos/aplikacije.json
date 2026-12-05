@@ -1,8 +1,8 @@
 {
   "schema": "or-aplikacije-v1",
-  "datasetRevision": "r-2add7abe75d2b1de",
-  "profilRevision": "d4c6a395",
-  "azurirano": "2026-11-23",
+  "datasetRevision": "r-4e1a9acc7195628e",
+  "profilRevision": "6b28297d",
+  "azurirano": "2026-12-05",
   "summary": {
     "ukupnoTimova": 82,
     "ukupnoObjekata": 55,
@@ -3821,8 +3821,8 @@
       "dopuna": null,
       "nacin": "link",
       "profil": {
-        "skor": 44,
-        "medalja": null,
+        "skor": 70,
+        "medalja": "srebro",
         "ose": [
           [
             "dosije",
@@ -3831,23 +3831,23 @@
           ],
           [
             "izvori",
-            0,
-            "0 izvora"
+            0.5,
+            "4 izvora"
           ],
           [
             "informacije",
-            0.3023,
-            "4 zapisa"
+            0.4864,
+            "9 zapisa"
           ],
           [
             "prisustva · kontakti",
-            0.8333,
-            "0 uživo · 5 kont."
+            1,
+            "0 uživo · 6 kont."
           ],
           [
             "dokumentovan rad",
-            0.8545,
-            "5 pred. · 7 pril."
+            0.8909,
+            "6 pred. · 8 pril."
           ]
         ]
       },

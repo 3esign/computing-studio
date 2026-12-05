@@ -1,7 +1,7 @@
 {
  "schema": "or-kolokvijum-v1",
  "dan": "2026-11-16",
- "azurirano": "2026-11-23",
+ "azurirano": "2026-12-05",
  "elementi": [
   "pasos",
   "ai-studio",
@@ -10224,15 +10224,15 @@
    "tim": "T64",
    "objekat": "Palata Beograd (Beograđanka) — projektovanje i statika",
    "procenat": 93,
-   "prilozi": 7,
+   "prilozi": 8,
    "elementi": {
     "pasos": {
      "stanje": "prihvaceno",
      "formati": [
       "PDF"
      ],
-     "datum": "2026-11-11",
-     "predaja": 1,
+     "datum": "2026-12-05",
+     "predaja": 2,
      "dopuna": "dopuniti tabelu podatak → izvor"
     },
     "ai-studio": {
@@ -10263,7 +10263,7 @@
    },
    "fali": [],
    "konsultacija": {
-    "datum": "2026-11-14",
+    "datum": "2026-12-05",
     "vrsta": "mejl"
    },
    "hronologija": [
@@ -10370,11 +10370,30 @@
      "datum": "2026-11-14",
      "element": "konsultacija",
      "vrsta": "mejl"
+    },
+    {
+     "datum": "2026-12-05",
+     "element": "prepiska",
+     "formati": [
+      "mejl"
+     ]
+    },
+    {
+     "datum": "2026-12-05",
+     "element": "pasos",
+     "formati": [
+      "PDF"
+     ]
+    },
+    {
+     "datum": "2026-12-05",
+     "element": "konsultacija",
+     "vrsta": "mejl"
     }
    ],
    "profil": {
-    "skor": 44,
-    "medalja": null,
+    "skor": 70,
+    "medalja": "srebro",
     "ose": [
      [
       "dosije",
@@ -10383,23 +10402,23 @@
      ],
      [
       "izvori",
-      0,
-      "0 izvora"
+      0.5,
+      "4 izvora"
      ],
      [
       "informacije",
-      0.3023,
-      "4 zapisa"
+      0.4864,
+      "9 zapisa"
      ],
      [
       "prisustva · kontakti",
-      0.8333,
-      "0 uživo · 5 kont."
+      1,
+      "0 uživo · 6 kont."
      ],
      [
       "dokumentovan rad",
-      0.8545,
-      "5 pred. · 7 pril."
+      0.8909,
+      "6 pred. · 8 pril."
      ]
     ]
    }
@@ -12869,5 +12888,5 @@
    }
   }
  ],
- "profilRevision": "d4c6a395"
+ "profilRevision": "6b28297d"
 }

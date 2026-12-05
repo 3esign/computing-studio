@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-11-09",
+  "updated": "2026-11-25",
   "note": {
     "en": "Student pilot digital passports, submitted by e-mail. The curated layer keeps claims with their sources; duplicates of one source are merged; legends are separated from facts; unknowns stay unknown. The original submission is preserved verbatim in originalText.",
     "sr": "Studentski piloti digitalnih pasoša (mejl 2026-10-12; prijem dokumenata 2026-10-18). Kurirani sloj čuva tvrdnje sa izvorima; ponavljanja istog izvora su spojena; legende odvojene od činjenica; nepoznato ostaje nepoznato. Originalni podnesci su doslovno sačuvani u originalText i u privatnoj evidenciji (van javnog izvoda). Imena podnosilaca nisu deo javnog izvoda — atribucija je po broju indeksa (odluka 20.10.2026)."
@@ -18901,24 +18901,25 @@
           "claims": [
             {
               "id": "T64:statika-i-konstrukcija:ab-jezgro-i-skelet",
-              "t": "Armiranobetonski skelet i centralno jezgro (101 m, 24 sprata)",
-              "v": "Konstrukcija visine 101 m po projektu prof. arh. Branka Pešića spaja masivni armiranobetonski skelet sa krutim centralnim AB jezgrom koje prima torzione i bočne udare vetra i oslobađa spratne osnove od nosećih pregradnih zidova",
+              "t": "Armiranobetonski skelet sa centralnim krutim jezgrom",
+              "v": "AB skeletni sistem sa centralnim krutim jezgrom, projektovan u saradnji sa domaćim statičarima i izvođačem GP „Rad“; jezgro objedinjuje liftovska okna, stepeništa i glavne instalacione kanale i prima najveći deo horizontalnih opterećenja (vetar, seizmičke sile); oko jezgra vitki AB stubovi i međuspratne tavanice daju slobodan, fleksibilan poslovni prostor",
               "s": [
-                "S1"
+                "S3"
               ],
-              "status": "unconfirmed",
+              "status": "source-reported",
               "category": "structure",
-              "unit": "m"
+              "locator": "str. 1, pasus 2"
             },
             {
               "id": "T64:statika-i-konstrukcija:temelji-i-zid-zavesa",
-              "t": "Duboko temeljenje i laka fasadna zid-zavesa",
-              "v": "Duboko temeljenje u stabilnom geološkom sloju sa krutom AB podkonstrukcijom, monolitne međuspratne AB ploče i spoljašnja zid-zavesa sa metalnim kasetnim panelima i tamnim termoizolacionim staklom",
+              "t": "Duboko temeljenje i podzemne etaže",
+              "v": "zbog velike koncentracije opterećenja na maloj osnovi kule i složenih geomehaničkih uslova: AB temeljna ploča velike debljine oslonjena na sistem šipova i dijafragmi; tri podzemne etaže izvedene uz zaštitne AB dijafragme protiv obrušavanja tla i susednih objekata i prodora podzemnih voda; u njima garaža i tehnička postrojenja (fasada je od ispravke zaseban zapis „zid-zavesa“)",
               "s": [
-                "S1"
+                "S5"
               ],
-              "status": "unconfirmed",
-              "category": "materials"
+              "status": "source-reported",
+              "category": "structure",
+              "locator": "str. 1–2, pasus 4"
             },
             {
               "id": "T64:statika-i-konstrukcija:liftovi-i-obnova-2020",
@@ -18929,6 +18930,17 @@
               ],
               "status": "unconfirmed",
               "category": "time"
+            },
+            {
+              "id": "T64:statika-i-konstrukcija:zid-zavesa",
+              "t": "Fasadna zid-zavesa",
+              "v": "zid-zavesa od tamnog eloksiranog aluminijuma i toniranog termoizolacionog stakla, okačena o međuspratne tavanice i oslobođena noseće funkcije (termički, zvučni i vizuelni omotač); vertikalni aluminijumski profili naglašavaju vitkost i štite od prekomernog sunčevog zračenja",
+              "s": [
+                "S4"
+              ],
+              "status": "source-reported",
+              "category": "materials",
+              "locator": "str. 1, pasus 3"
             }
           ]
         },
@@ -18941,11 +18953,70 @@
           "claims": [
             {
               "id": "T64:napomena:izvori-pored-podataka",
-              "t": "Izvori moraju stajati uz pojedinačne podatke",
-              "v": "Podnesak navodi pet izvora zbirno na kraju dokumenta bez URL linkova i bez vezivanja uz konkretne konstruktivne podatke; tvrdnje su objavljene kao nepotvrđene dok tim ne dostavi tabelu podatak → izvor.",
-              "s": [],
-              "status": "unknown",
-              "category": "questions"
+              "t": "Izvori uz podatke — ispravka od 25.11.2026",
+              "v": "Prvi podnesak (11.11.2026) navodio je izvore zbirno na kraju i objavljen je kao nepotvrđen. Ispravljena verzija (mejl 25.11.2026) vezuje po jedan izvor uz svaki od četiri pasusa: osnovni podaci, konstruktivni sistem, fasada i temeljenje. Izvori su navedeni bez URL-a i strane, pa su ovi zapisi prijavljeni izvorom, a ne provereni. Zapis o liftovima i rekonstrukciji 2020–2022 nije deo ispravke i ostaje nepotvrđen.",
+              "s": [
+                "S2",
+                "S3",
+                "S4",
+                "S5"
+              ],
+              "status": "source-reported",
+              "category": "documents"
+            }
+          ]
+        },
+        {
+          "id": "osnovni",
+          "title": {
+            "sr": "Osnovni podaci",
+            "en": "Basic record"
+          },
+          "claims": [
+            {
+              "id": "T64:osnovni:gradnja-1969-1974",
+              "t": "Period gradnje i mesto",
+              "v": "izgrađena između 1969. i 1974. godine na uglu ulica Kralja Milana i Masarikove",
+              "s": [
+                "S2"
+              ],
+              "status": "source-reported",
+              "category": "time",
+              "locator": "str. 1, pasus 1"
+            },
+            {
+              "id": "T64:osnovni:autor",
+              "t": "Autor",
+              "v": "arhitekta Branko Pešić, koji je objekat zamislio kao prvi pravi beogradski oblakoder u užem centru grada",
+              "s": [
+                "S2"
+              ],
+              "status": "source-reported",
+              "category": "people",
+              "locator": "str. 1, pasus 1"
+            },
+            {
+              "id": "T64:osnovni:visina-i-spratnost",
+              "t": "Visina i spratnost",
+              "v": "101 m; 24 sprata i 3 podzemne etaže",
+              "s": [
+                "S2"
+              ],
+              "status": "source-reported",
+              "category": "geometry",
+              "unit": "m",
+              "locator": "str. 1, pasus 1"
+            },
+            {
+              "id": "T64:osnovni:otvaranje",
+              "t": "Svečano otvaranje",
+              "v": "22. april 1974.",
+              "s": [
+                "S2"
+              ],
+              "status": "source-reported",
+              "category": "time",
+              "locator": "str. 1, pasus 1"
             }
           ]
         }
@@ -18956,6 +19027,30 @@
           "label": "Opšti spisak izvora na kraju podneska tima T64 (Zvanični portal Grada Beograda, Gradnja.rs, Mapamag, Građevinarstvo.rs i enciklopedijske reference o arh. Branku Pešiću — bez vezivanja uz pojedinačne tvrdnje)",
           "kind": "studentski podnesak",
           "url": "https://www.gradnja.rs/"
+        },
+        {
+          "id": "S2",
+          "label": "Monografija „Arhitekta Branko Pešić“ i arhiva Zavoda za zaštitu spomenika kulture grada Beograda (navod tima T64 uz osnovne podatke; bez autora, godine izdanja, strane i signature arhivske građe)",
+          "kind": "monografija i arhiva (navod studenta)",
+          "locator": "ispravljen pasoš T64, str. 1, pasus 1"
+        },
+        {
+          "id": "S3",
+          "label": "Tehnička dokumentacija GP „Rad“ Beograd i stručni radovi sa Građevinskog fakulteta Univerziteta u Beogradu o visokim zgradama (navod tima T64 uz konstruktivni sistem; bez naslova pojedinačnih radova)",
+          "kind": "tehnička dokumentacija i stručni radovi (navod studenta)",
+          "locator": "ispravljen pasoš T64, str. 1, pasus 2"
+        },
+        {
+          "id": "S4",
+          "label": "Monografija „Moderna arhitektura Beograda 1945–1975“ (navod tima T64 uz fasadu; bez autora, izdavača i strane)",
+          "kind": "monografija (navod studenta)",
+          "locator": "ispravljen pasoš T64, str. 1, pasus 3"
+        },
+        {
+          "id": "S5",
+          "label": "Zbornik radova Saveza građevinskih inženjera i tehničara Jugoslavije i publikacija „Izgradnja“ iz 1973. godine (navod tima T64 uz temeljenje; bez broja sveske i strane)",
+          "kind": "zbornik i stručni časopis (navod studenta)",
+          "locator": "ispravljen pasoš T64, str. 1–2, pasus 4"
         }
       ],
       "originalSource": {
@@ -23888,5 +23983,5 @@
       "state": "zavedeno 2026-10-19 — registar timova: docs/data/pasos/timovi-evidencija.json (28 stavki, 5 otvorenih pitanja)"
     }
   ],
-  "datasetRevision": "r-2add7abe75d2b1de"
+  "datasetRevision": "r-4e1a9acc7195628e"
 }

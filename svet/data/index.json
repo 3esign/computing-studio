@@ -1,8 +1,8 @@
 {
-  "datasetRevision": "r-2add7abe75d2b1de",
+  "datasetRevision": "r-4e1a9acc7195628e",
   "registeredTeams": 82,
   "curatedPassportsCount": 75,
-  "totalCuratedClaims": 1704,
+  "totalCuratedClaims": 1709,
   "passports": [
     {
       "id": "T01",
@@ -367,8 +367,8 @@
     {
       "id": "T64",
       "object": "Palata Beograd (Beograđanka) — projektovanje i statika",
-      "sections": 2,
-      "claims": 4
+      "sections": 3,
+      "claims": 9
     },
     {
       "id": "T65",

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updated": "2026-11-24",
+  "updated": "2026-12-05",
   "source": "Konsolidovani registar nastave OR 2026/2027 · Beograd UNT FGM",
   "note": {
     "en": "Official public team registry: team IDs, index numbers, assigned architectural objects, research subtopics, and progress stages. Student names are strictly omitted in compliance with privacy guidelines.",
@@ -1339,17 +1339,18 @@
       "location": "Masarikova 5, Beograd",
       "topic": "Projektovanje i statički proračuni, saradnja arhitekata i građevinaca",
       "progressStage": 5,
-      "progressLabel": "Pasoš, AI Studio i skica na sajtu — čeka se tabela izvora (11.11)",
-      "status": "Pasoš Palate Beograd — projektovanje i statika (4 zapisa) kuriran u javni sloj uz napomenu profesora: izvori samo kao spisak na kraju — traži se tabela podatak → izvor (11.11); AI Studio aplikacija i ručni crtež u galeriji.",
-      "submissionsCount": 12,
+      "progressLabel": "Pasoš sa izvorima uz podatke, AI Studio i skica na sajtu (25.11)",
+      "status": "Ispravljen pasoš Palate Beograd — projektovanje i statika (mejl 25.11) kuriran u javni sloj (9 zapisa u 3 poglavlja): uz svaki od četiri pasusa (osnovni podaci, konstruktivni sistem, fasada, temeljenje) stoji navedeni izvor — monografije, tehnička dokumentacija GP „Rad“, zbornik SGIT Jugoslavije i „Izgradnja“ 1973. Izvori su bez URL-a i strane, pa su podaci prijavljeni izvorom, ne provereni; zapis o liftovima i rekonstrukciji 2020–2022 ostaje nepotvrđen. AI Studio aplikacija i ručni crtež u galeriji.",
+      "submissionsCount": 14,
       "hasPassport": true,
       "flags": [
         "Razjašnjeno: indeks 29 OG nije ista osoba kao indeks 29 OA",
         "Prijem 30.10: profesor — usmeriti AI ka preciznijem 3D modelu; za sistem je potreban pasoš podatak/izvor.",
-        "Prijem 11.11: predat pasoš i ručni crtež Beograđanke; profesor uputio tim da izvori moraju stajati pojedinačno pored podataka."
+        "Prijem 11.11: predat pasoš i ručni crtež Beograđanke; profesor uputio tim da izvori moraju stajati pojedinačno pored podataka.",
+        "Prijem 05.12: ispravljen pasoš (mejl 25.11) — izvori stoje uz pojedinačne podatke, po uputstvu od 11.11."
       ],
-      "claimsCount": 4,
-      "sectionsCount": 2
+      "claimsCount": 9,
+      "sectionsCount": 3
     },
     {
       "id": "T65",
@@ -1719,5 +1720,5 @@
       "sectionsCount": 0
     }
   ],
-  "datasetRevision": "r-2add7abe75d2b1de"
+  "datasetRevision": "r-4e1a9acc7195628e"
 }

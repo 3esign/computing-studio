@@ -1822,13 +1822,13 @@
       "z": 65.01,
       "type": "standard",
       "progressStage": 5,
-      "progressLabel": "Pasoš, AI Studio i skica na sajtu — čeka se tabela izvora (11.11)",
-      "status": "Pasoš Palate Beograd — projektovanje i statika (4 zapisa) kuriran u javni sloj uz napomenu profesora: izvori samo kao spisak na kraju — traži se tabela podatak → izvor (11.11); AI Studio aplikacija i ručni crtež u galeriji.",
+      "progressLabel": "Pasoš sa izvorima uz podatke, AI Studio i skica na sajtu (25.11)",
+      "status": "Ispravljen pasoš Palate Beograd — projektovanje i statika (mejl 25.11) kuriran u javni sloj (9 zapisa u 3 poglavlja): uz svaki od četiri pasusa (osnovni podaci, konstruktivni sistem, fasada, temeljenje) stoji navedeni izvor — monografije, tehnička dokumentacija GP „Rad“, zbornik SGIT Jugoslavije i „Izgradnja“ 1973. Izvori su bez URL-a i strane, pa su podaci prijavljeni izvorom, ne provereni; zapis o liftovima i rekonstrukciji 2020–2022 ostaje nepotvrđen. AI Studio aplikacija i ručni crtež u galeriji.",
       "hasPassport": true,
-      "claimsCount": 4,
-      "sectionsCount": 2,
-      "previewClaim": "Konstrukcija visine 101 m po projektu prof. arh. Branka Pešića spaja masivni armiranobetonski skelet sa krutim centralnim AB jezgrom koje prima torzione i bočne udare vetra i oslobađa spratne osnove od nosećih pregradnih zidova",
-      "previewSource": "Opšti spisak izvora na kraju podneska tima T64 (Zvanični portal Grada Beograda, Gradnja.rs, Mapamag, Građevinarstvo.rs i enciklopedijske reference o arh. Branku Pešiću — bez vezivanja uz pojedinačne tvrdnje)",
+      "claimsCount": 9,
+      "sectionsCount": 3,
+      "previewClaim": "AB skeletni sistem sa centralnim krutim jezgrom, projektovan u saradnji sa domaćim statičarima i izvođačem GP „Rad“; jezgro objedinjuje liftovska okna, stepeništa i glavne instalacione kanale i prima najveći deo horizontalnih opterećenja (vetar, seizmičke sile); oko jezgra vitki AB stubovi i međuspratne tavanice daju slobodan, fleksibilan poslovni prostor",
+      "previewSource": "Tehnička dokumentacija GP „Rad“ Beograd i stručni radovi sa Građevinskog fakulteta Univerziteta u Beogradu o visokim zgradama (navod tima T64 uz konstruktivni sistem; bez naslova pojedinačnih radova)",
       "locationStatus": "approximate",
       "city": "Beograd",
       "geometryStatus": "illustrative",
@@ -2342,6 +2342,6 @@
       "building": "B01ffbf6e"
     }
   ],
-  "datasetRevision": "r-2add7abe75d2b1de",
+  "datasetRevision": "r-4e1a9acc7195628e",
   "coordinateNote": "Koordinate su približne lokacije objekata iz kuriranog skupa mape registra (spojeno 2026-10-25); nijedna nije nezavisno proverena na terenu. Timovi T12, T25, T39, T59 zadržavaju izjavljenu tačku registra jer im je deljena lokacija još otvoreno pitanje."
 }
